@@ -1,3 +1,7 @@
+```diff
+- Esse projeto está em desenvolvimento e o código inicial ainda não foi disponibilizado.
+```
+
 # Análise de Coocorrência de Diagnósticos em Prontuários
 
 Script em Python para identificar e ranquear os pares de diagnósticos (comorbidades) mais frequentes em registros clínicos de pacientes.
